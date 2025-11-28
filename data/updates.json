@@ -1,0 +1,46 @@
+{
+    "highlights": [
+        "20:00 – Destiny 2 raid teaching lobby",
+        "21:30 – Apex Legends ranked climb (Diamond)",
+        "23:00 – Fortnite zero-build customs",
+        "00:30 – Minecraft mega-build collab"
+    ],
+    "events": [
+        {
+            "name": "NeoCup Tri-Game Tournament",
+            "date": "Dec 05",
+            "platform": "Crossplay"
+        },
+        {
+            "name": "Creator Spotlight Showcase",
+            "date": "Dec 11",
+            "platform": "Twitch"
+        },
+        {
+            "name": "Holiday Charity Stream",
+            "date": "Dec 18",
+            "platform": "YouTube"
+        }
+    ],
+    "news": [
+        {
+            "title": "New raid roster open",
+            "time": "Updated 2m ago",
+            "game": "Destiny 2",
+            "summary": "Sherpas needed for this weekend’s Root of Nightmares clears."
+        },
+        {
+            "title": "Clip of the Week voting",
+            "time": "Updated 7m ago",
+            "game": "Community",
+            "summary": "Submit your best plays before Friday midnight to earn the spotlight role."
+        },
+        {
+            "title": "Server patch maintenance",
+            "time": "Updated 20m ago",
+            "game": "Minecraft",
+            "summary": "Survival realm upgrades at 03:00 UTC — expect a brief reboot."
+        }
+    ]
+}
+

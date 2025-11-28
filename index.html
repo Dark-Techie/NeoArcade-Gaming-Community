@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeoArcade – Gaming Community</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <span class="logo">NA</span>
+            <div>
+                <h1>NeoArcade</h1>
+                <p>Your late‑night gaming community</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#events">Events</a>
+            <a href="#intel">Intel</a>
+            <a href="#news">Intel Feed</a>
+            <a href="#community">Community</a>
+        </nav>
+        <button id="themeToggle" class="theme-toggle">Dark</button>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Squad up. Level up. Stay up.</h2>
+                <p>Join hundreds of players for nightly raids, tournaments, and chill sessions across your favorite titles.</p>
+                <button id="joinBtn" class="primary-btn">Join the Discord</button>
+            </div>
+            <div class="hero-card">
+                <h3>Tonight’s Highlights</h3>
+                <ul id="tonightList">
+                    <!-- Filled by JS -->
+                </ul>
+            </div>
+        </section>
+
+                            <section id="intel" class="section stats-panel">
+            <div class="section-header">
+                <h2>Community Pulse</h2>
+                <span id="apiStatus" class="api-status">Syncing data…</span>
+            </div>
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <span class="stat-label">Members online</span>
+                    <span id="membersOnline" class="stat-value">0</span>
+                    <small>Live from fireteam voice</small>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-label">Matches queued</span>
+                    <span id="queuedMatches" class="stat-value">0</span>
+                    <small>Across ranked + scrims</small>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-label">Clips uploaded</span>
+                    <span id="clipsUploaded" class="stat-value">0</span>
+                    <small>Past 24 hours</small>
+                </article>
+            </div>
+        </section>
+
+        <section id="games" class="section section-grid">
+            <h2>Featured Games</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Valorant</h3>
+                    <p>Ranked grind squads, custom lobbies, and weekly aim training rooms.</p>
+                </article>
+                <article class="card">
+                    <h3>Fortnite</h3>
+                    <p>Build battles, creative maps, and casual zero‑build nights.</p>
+                </article>
+                <article class="card">
+                    <h3>Minecraft</h3>
+                    <p>Community survival server, events, and build competitions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="events" class="section">
+            <h2>Upcoming Events</h2>
+            <ul id="eventsList" class="event-list">
+                <!-- Filled by JS -->
+            </ul>
+        </section>
+
+        <section id="news" class="section news-feed">
+            <div class="section-header">
+                <h2>Intel Feed</h2>
+                <button id="refreshNews" class="ghost-btn">Refresh</button>
+            </div>
+            <div id="newsList" class="news-cards">
+                <p class="muted">Loading intel…</p>
+            </div>
+        </section>
+
+        <section id="community" class="section community-section">
+            <h2>Stay Connected</h2>
+            <div id="savedProfile" class="saved-profile hidden" aria-live="polite">
+                <p>Welcome back, <span id="savedName"></span>! Your alerts are active.</p>
+                <button id="clearProfile" class="ghost-btn small">Switch profile</button>
+            </div>
+            <form id="signupForm" class="signup-form">
+                <label>
+                    Gamer Tag
+                    <input type="text" id="gamerTag" required />
+                </label>
+                <label>
+                    Favorite Game
+                    <input type="text" id="favoriteGame" />
+                </label>
+                <label>
+                    Email
+                    <input type="email" id="email" required />
+                </label>
+                <button type="submit" class="primary-btn">Get Community Updates</button>
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+            <small class="muted">Your preferences and theme are stored securely on this device.</small>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> NeoArcade Gaming Community</p>
+    </footer>
+
+    <div id="cookieBanner" class="cookie-banner hidden" role="dialog" aria-live="polite">
+        <p>NeoArcade uses cookies for theme memory and event analytics. Review our <a href="#">privacy briefing</a>.</p>
+        <div class="cookie-actions">
+            <button id="acceptCookies" class="primary-btn small">Accept</button>
+            <button id="declineCookies" class="ghost-btn small">Decline</button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
